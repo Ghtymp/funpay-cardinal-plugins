@@ -1,6 +1,6 @@
 # FunPay Cardinal — Plugin Collection
 
-Набор дополнительных плагинов для [FunPay Cardinal](https://github.com/Meisner04/FunPayCardinal).
+Набор дополнительных плагинов для [FunPay Cardinal]
 
 ## 📦 Список плагинов
 
@@ -88,10 +88,8 @@ storage/plugins/buyer_auto_refund_status.json
 - Python и зависимости, необходимые FunPay Cardinal.
 - Дополнительные библиотеки для отдельных плагинов, если они требуются.
 
-## 📄 Лицензия
-
-Можете делиться со всеми , развивайте , буду раз если под копится хотябы 10 звезд
-
+## Советы
+-вступить ко  мне в тгк ,буду очень рад https://t.me/cardinalpluginforfunpay
 ---
 
 **FunPay Cardinal Plugin Collection**
